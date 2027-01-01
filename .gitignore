@@ -1,0 +1,26 @@
+# Büyük ham veri seti ve ara görüntü klasörleri
+Ultrasound Fetus Dataset/
+outputs/hafta3/on_islenmis_goruntuler/
+outputs/hafta4/veri_seti/
+
+# Büyük model ağırlık dosyaları (GitHub 100 MB sınırı)
+*.pth
+*.pt
+
+# Yedek, önizleme ve geçici dosyalar
+outputs/teslim/backup_*.docx
+outputs/teslim/_onizleme_*.pdf
+~$*
+vaka_raporu_*.json
+
+# Python ve IDE/sistem dosyaları
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.vscode/
+.idea/
+.antigravityrules
+Thumbs.db
+.DS_Store

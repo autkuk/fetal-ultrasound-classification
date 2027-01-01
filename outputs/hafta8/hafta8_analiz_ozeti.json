@@ -1,0 +1,236 @@
+{
+  "roc_analizi": {
+    "oof_resnet50_n1334": {
+      "auc": 0.55508,
+      "ci_low": 0.51965,
+      "ci_high": 0.59081,
+      "youden_j": 0.10613,
+      "opt_threshold": 0.72091,
+      "opt_sensitivity": 0.44344,
+      "opt_specificity": 0.66269,
+      "opt_fpr": 0.33731,
+      "opt_balanced_accuracy": 0.55307
+    },
+    "oof_efficientnet_b0_n1334": {
+      "auc": 0.53086,
+      "ci_low": 0.49554,
+      "ci_high": 0.56379,
+      "youden_j": 0.08248,
+      "opt_threshold": 0.70324,
+      "opt_sensitivity": 0.48248,
+      "opt_specificity": 0.6,
+      "opt_fpr": 0.4,
+      "opt_balanced_accuracy": 0.54124
+    },
+    "test_h5_resnet50_n267": {
+      "auc": 0.50642,
+      "ci_low": 0.43097,
+      "ci_high": 0.58202,
+      "youden_j": 0.11037,
+      "opt_threshold": 0.97489,
+      "opt_sensitivity": 0.185,
+      "opt_specificity": 0.92537,
+      "opt_fpr": 0.07463,
+      "opt_balanced_accuracy": 0.55519
+    },
+    "test_h6_efficientnet_b0_n267": {
+      "auc": 0.4959,
+      "ci_low": 0.41348,
+      "ci_high": 0.57904,
+      "youden_j": 0.07918,
+      "opt_threshold": 0.39931,
+      "opt_sensitivity": 0.915,
+      "opt_specificity": 0.16418,
+      "opt_fpr": 0.83582,
+      "opt_balanced_accuracy": 0.53959
+    },
+    "kat_bazli_auc_resnet50": [
+      0.6034,
+      0.51269,
+      0.53295,
+      0.60836,
+      0.52584
+    ],
+    "kat_bazli_auc_efficientnet_b0": [
+      0.54403,
+      0.55496,
+      0.52549,
+      0.54578,
+      0.53113
+    ]
+  },
+  "ttesti_ozeti": [
+    {
+      "test_turu": "Eslestirilmis_t_testi_5kat",
+      "metrik": "accuracy",
+      "grup_1_ort": 0.74813,
+      "grup_2_ort": 0.75337,
+      "fark_ort": -0.00524,
+      "t_istatistigi": -1.2459,
+      "p_degeri": 0.28079,
+      "cohen_d": -0.5572,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Eslestirilmis_t_testi_5kat",
+      "metrik": "sensitivity",
+      "grup_1_ort": 0.976,
+      "grup_2_ort": 0.991,
+      "fark_ort": -0.015,
+      "t_istatistigi": -1.8974,
+      "p_degeri": 0.13064,
+      "cohen_d": -0.8485,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Eslestirilmis_t_testi_5kat",
+      "metrik": "specificity",
+      "grup_1_ort": 0.06866,
+      "grup_2_ort": 0.04478,
+      "fark_ort": 0.02388,
+      "t_istatistigi": 1.0642,
+      "p_degeri": 0.34722,
+      "cohen_d": 0.4759,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Eslestirilmis_t_testi_5kat",
+      "metrik": "macro_f1",
+      "grup_1_ort": 0.48265,
+      "grup_2_ort": 0.46794,
+      "fark_ort": 0.01471,
+      "t_istatistigi": 0.861,
+      "p_degeri": 0.43778,
+      "cohen_d": 0.3851,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Eslestirilmis_t_testi_5kat",
+      "metrik": "balanced_accuracy",
+      "grup_1_ort": 0.52233,
+      "grup_2_ort": 0.51789,
+      "fark_ort": 0.00444,
+      "t_istatistigi": 0.5091,
+      "p_degeri": 0.63745,
+      "cohen_d": 0.2277,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Eslestirilmis_t_testi_5kat",
+      "metrik": "fold_auc",
+      "grup_1_ort": 0.55665,
+      "grup_2_ort": 0.54028,
+      "fark_ort": 0.01637,
+      "t_istatistigi": 0.8199,
+      "p_degeri": 0.45833,
+      "cohen_d": 0.3667,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Welch_t_testi_Normal_vs_Anomali",
+      "metrik": "resnet50_olasilik_malignant",
+      "grup_1_ort": 0.71344,
+      "grup_2_ort": 0.68668,
+      "fark_ort": 0.02676,
+      "t_istatistigi": 3.6689,
+      "p_degeri": 0.00027,
+      "cohen_d": 0.2335,
+      "anlamli_mi": true
+    },
+    {
+      "test_turu": "Welch_t_testi_Normal_vs_Anomali",
+      "metrik": "efficientnet_b0_olasilik_malignant",
+      "grup_1_ort": 0.70071,
+      "grup_2_ort": 0.68818,
+      "fark_ort": 0.01253,
+      "t_istatistigi": 2.0044,
+      "p_degeri": 0.04553,
+      "cohen_d": 0.1288,
+      "anlamli_mi": true
+    },
+    {
+      "test_turu": "Welch_t_testi_Normal_vs_Anomali",
+      "metrik": "islenmis_parlaklik_ort",
+      "grup_1_ort": 60.28406,
+      "grup_2_ort": 60.20152,
+      "fark_ort": 0.08254,
+      "t_istatistigi": 0.0843,
+      "p_degeri": 0.93282,
+      "cohen_d": 0.0055,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Welch_t_testi_Normal_vs_Anomali",
+      "metrik": "islenmis_kontrast_std",
+      "grup_1_ort": 55.69076,
+      "grup_2_ort": 56.35078,
+      "fark_ort": -0.66002,
+      "t_istatistigi": -1.456,
+      "p_degeri": 0.14598,
+      "cohen_d": -0.0931,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Welch_t_testi_Normal_vs_Anomali",
+      "metrik": "islenmis_kenar_gradyan",
+      "grup_1_ort": 84.10294,
+      "grup_2_ort": 85.58979,
+      "fark_ort": -1.48685,
+      "t_istatistigi": -1.1724,
+      "p_degeri": 0.24155,
+      "cohen_d": -0.0754,
+      "anlamli_mi": false
+    },
+    {
+      "test_turu": "Welch_t_testi_Normal_vs_Anomali",
+      "metrik": "islenmis_entropi",
+      "grup_1_ort": 6.71041,
+      "grup_2_ort": 6.69344,
+      "fark_ort": 0.01697,
+      "t_istatistigi": 0.3748,
+      "p_degeri": 0.70796,
+      "cohen_d": 0.0242,
+      "anlamli_mi": false
+    }
+  ],
+  "gradcam_ozeti": {
+    "ornek_50_resnet50_aktif_odak_ort_pct": 89.85,
+    "ornek_50_resnet50_aktif_odak_std_pct": 6.44,
+    "ornek_50_efficientnet_b0_aktif_odak_ort_pct": 89.59,
+    "ornek_50_efficientnet_b0_aktif_odak_std_pct": 7.52,
+    "temsili_ornekler": [
+      {
+        "kategori": "TP",
+        "temiz_id": "US_CLN_0995",
+        "dosya_adi": "997_HC.png",
+        "gercek_sinif": "malignant",
+        "resnet_odak_pct": 97.53,
+        "efficientnet_odak_pct": 99.21
+      },
+      {
+        "kategori": "TN",
+        "temiz_id": "US_CLN_1197",
+        "dosya_adi": "279_HC.png",
+        "gercek_sinif": "normal_benign",
+        "resnet_odak_pct": 87.17,
+        "efficientnet_odak_pct": 88.08
+      },
+      {
+        "kategori": "FP",
+        "temiz_id": "US_CLN_1081",
+        "dosya_adi": "174_HC.png",
+        "gercek_sinif": "normal_benign",
+        "resnet_odak_pct": 95.67,
+        "efficientnet_odak_pct": 90.38
+      },
+      {
+        "kategori": "FN",
+        "temiz_id": "US_CLN_0444",
+        "dosya_adi": "4_HC.png",
+        "gercek_sinif": "malignant",
+        "resnet_odak_pct": 82.09,
+        "efficientnet_odak_pct": 83.24
+      }
+    ]
+  }
+}

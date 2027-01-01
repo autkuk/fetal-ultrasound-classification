@@ -1,0 +1,30 @@
+{
+  "model": "EfficientNet-B0 (ImageNet1K_V1)",
+  "parametre_sayisi": 4010110,
+  "parametre_milyon": 4.01,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "pytorch_version": "2.14.1+cu126",
+  "cuda_version": "12.6",
+  "toplam_egitim_suresi_sn": 126.93,
+  "maks_vram_mb": 1494.5,
+  "tamamlanan_epoch": 18,
+  "en_iyi_epoch": 11,
+  "en_iyi_val_macro_f1": 0.54732,
+  "en_iyi_val_loss": 0.64289,
+  "ic_egitim_sayisi": 1361,
+  "ic_dogrulama_sayisi": 160,
+  "kilitli_test_sayisi": 267,
+  "test_loss": 0.69695,
+  "test_metrics": {
+    "accuracy": 0.66667,
+    "sensitivity": 0.82,
+    "specificity": 0.20896,
+    "precision": 0.75576,
+    "f1_malignant": 0.78657,
+    "macro_f1": 0.51294,
+    "tn": 14,
+    "fp": 53,
+    "fn": 36,
+    "tp": 164
+  }
+}

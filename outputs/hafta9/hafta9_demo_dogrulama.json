@@ -1,0 +1,109 @@
+{
+  "cihaz": "GPU: NVIDIA GeForce RTX 4050 Laptop GPU",
+  "modeller": {
+    "resnet50": {
+      "model_key": "resnet50",
+      "model_label": "ResNet-50",
+      "best_fold": 1,
+      "hyperparams": {
+        "hp_adi": "HP1_Temel_Agirliksiz",
+        "weight_mode": "none",
+        "dropout": 0.4,
+        "weight_decay": 0.0001,
+        "lr_late": 0.0001,
+        "lr_head": 0.0003,
+        "label_smoothing": 0.05,
+        "unfreeze": "all"
+      },
+      "checkpoint_path": "D:\\Dersler\\bitirme projesi\\outputs\\hafta7\\en_iyi_resnet50_kfold.pth"
+    },
+    "efficientnet_b0": {
+      "model_key": "efficientnet_b0",
+      "model_label": "EfficientNet-B0",
+      "best_fold": 4,
+      "hyperparams": {
+        "hp_adi": "HP1_Temel_Agirliksiz",
+        "weight_mode": "none",
+        "dropout": 0.4,
+        "weight_decay": 0.0001,
+        "lr_late": 0.0001,
+        "lr_head": 0.0003,
+        "label_smoothing": 0.05,
+        "unfreeze": "all"
+      },
+      "checkpoint_path": "D:\\Dersler\\bitirme projesi\\outputs\\hafta7\\en_iyi_efficientnet_b0_kfold.pth"
+    }
+  },
+  "youden_esikleri": {
+    "resnet50": 0.721,
+    "efficientnet_b0": 0.703
+  },
+  "dogrulama_senaryolari": [
+    {
+      "senaryo": "ham_malignant",
+      "temiz_id": "US_CLN_0002",
+      "dosya_adi": "101_HC.png",
+      "gercek_sinif": "malignant",
+      "on_isleme_uygulandi": true,
+      "giris_boyutu": "800x540",
+      "resnet50": {
+        "tahmin": "Malignant (Anomali Var)",
+        "esik": 0.721,
+        "prob_malignant": 0.87769,
+        "aktif_odak_pct": 94.43,
+        "cikarim_ms": 347.2
+      },
+      "efficientnet_b0": {
+        "tahmin": "Malignant (Anomali Var)",
+        "esik": 0.703,
+        "prob_malignant": 0.90373,
+        "aktif_odak_pct": 95.13,
+        "cikarim_ms": 104.19
+      }
+    },
+    {
+      "senaryo": "ham_normal_benign",
+      "temiz_id": "US_CLN_1006",
+      "dosya_adi": "106_HC.png",
+      "gercek_sinif": "normal_benign",
+      "on_isleme_uygulandi": true,
+      "giris_boyutu": "800x540",
+      "resnet50": {
+        "tahmin": "Normal / Benign",
+        "esik": 0.721,
+        "prob_malignant": 0.37679,
+        "aktif_odak_pct": 82.03,
+        "cikarim_ms": 46.21
+      },
+      "efficientnet_b0": {
+        "tahmin": "Normal / Benign",
+        "esik": 0.703,
+        "prob_malignant": 0.40166,
+        "aktif_odak_pct": 62.04,
+        "cikarim_ms": 63.22
+      }
+    },
+    {
+      "senaryo": "on_islenmis_224_malignant",
+      "temiz_id": "US_CLN_0002",
+      "dosya_adi": "101_HC.png",
+      "gercek_sinif": "malignant",
+      "on_isleme_uygulandi": false,
+      "giris_boyutu": "224x224",
+      "resnet50": {
+        "tahmin": "Malignant (Anomali Var)",
+        "esik": 0.721,
+        "prob_malignant": 0.87769,
+        "aktif_odak_pct": 94.43,
+        "cikarim_ms": 45.25
+      },
+      "efficientnet_b0": {
+        "tahmin": "Malignant (Anomali Var)",
+        "esik": 0.703,
+        "prob_malignant": 0.90373,
+        "aktif_odak_pct": 95.13,
+        "cikarim_ms": 62.76
+      }
+    }
+  ]
+}

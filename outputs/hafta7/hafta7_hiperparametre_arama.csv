@@ -1,0 +1,4 @@
+﻿hp_adi,weight_mode,dropout,weight_decay,lr_late,lr_head,label_smoothing,unfreeze,en_iyi_epoch,en_iyi_train_acc,val_loss,accuracy,sensitivity,specificity,precision,f1_malignant,macro_f1,balanced_accuracy,secim_skoru,sure_sn
+HP1_Temel_Agirliksiz,none,0.4,0.0001,0.0001,0.0003,0.05,all,2,0.74414,0.62588,0.73034,0.935,0.1194,0.76016,0.83857,0.51019,0.5272,0.5187,110.18
+HP2_Dengeli_Agirlikli,inverse,0.5,0.001,5e-05,0.0002,0.05,partial,3,0.5164,0.68757,0.65918,0.805,0.22388,0.75587,0.77966,0.5138,0.51444,0.51412,39.68
+HP3_Yumusak_YuksekReg,sqrt_inverse,0.5,0.005,3e-05,0.0001,0.08,partial,3,0.68791,0.65043,0.71536,0.91,0.13433,0.75833,0.82727,0.50938,0.52216,0.51577,24.26

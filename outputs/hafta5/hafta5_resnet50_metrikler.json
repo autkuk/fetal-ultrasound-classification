@@ -1,0 +1,28 @@
+{
+  "model": "ResNet-50 (ImageNet1K_V2)",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "pytorch_version": "2.14.1+cu126",
+  "cuda_version": "12.6",
+  "toplam_egitim_suresi_sn": 127.97,
+  "maks_vram_mb": 1722.4,
+  "tamamlanan_epoch": 21,
+  "en_iyi_epoch": 14,
+  "en_iyi_val_macro_f1": 0.56096,
+  "en_iyi_val_loss": 0.83132,
+  "ic_egitim_sayisi": 1361,
+  "ic_dogrulama_sayisi": 160,
+  "kilitli_test_sayisi": 267,
+  "test_loss": 0.86027,
+  "test_metrics": {
+    "accuracy": 0.62547,
+    "sensitivity": 0.79,
+    "specificity": 0.13433,
+    "precision": 0.73148,
+    "f1_malignant": 0.75962,
+    "macro_f1": 0.45608,
+    "tn": 9,
+    "fp": 58,
+    "fn": 42,
+    "tp": 158
+  }
+}

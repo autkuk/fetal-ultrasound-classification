@@ -1,0 +1,13 @@
+﻿test_turu,metrik,grup_1_ort,grup_2_ort,fark_ort,t_istatistigi,p_degeri,cohen_d,anlamli_mi
+Eslestirilmis_t_testi_5kat,accuracy,0.74813,0.75337,-0.00524,-1.2459,0.28079,-0.5572,False
+Eslestirilmis_t_testi_5kat,sensitivity,0.976,0.991,-0.015,-1.8974,0.13064,-0.8485,False
+Eslestirilmis_t_testi_5kat,specificity,0.06866,0.04478,0.02388,1.0642,0.34722,0.4759,False
+Eslestirilmis_t_testi_5kat,macro_f1,0.48265,0.46794,0.01471,0.861,0.43778,0.3851,False
+Eslestirilmis_t_testi_5kat,balanced_accuracy,0.52233,0.51789,0.00444,0.5091,0.63745,0.2277,False
+Eslestirilmis_t_testi_5kat,fold_auc,0.55665,0.54028,0.01637,0.8199,0.45833,0.3667,False
+Welch_t_testi_Normal_vs_Anomali,resnet50_olasilik_malignant,0.71344,0.68668,0.02676,3.6689,0.00027,0.2335,True
+Welch_t_testi_Normal_vs_Anomali,efficientnet_b0_olasilik_malignant,0.70071,0.68818,0.01253,2.0044,0.04553,0.1288,True
+Welch_t_testi_Normal_vs_Anomali,islenmis_parlaklik_ort,60.28406,60.20152,0.08254,0.0843,0.93282,0.0055,False
+Welch_t_testi_Normal_vs_Anomali,islenmis_kontrast_std,55.69076,56.35078,-0.66002,-1.456,0.14598,-0.0931,False
+Welch_t_testi_Normal_vs_Anomali,islenmis_kenar_gradyan,84.10294,85.58979,-1.48685,-1.1724,0.24155,-0.0754,False
+Welch_t_testi_Normal_vs_Anomali,islenmis_entropi,6.71041,6.69344,0.01697,0.3748,0.70796,0.0242,False
